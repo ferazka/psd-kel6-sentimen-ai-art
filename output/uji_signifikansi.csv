@@ -1,0 +1,4 @@
+Model A,Model B,"Selisih CV F1-macro (A - B, poin %)",t-stat,p (t-test),Hanya Model A benar,Hanya Model B benar,p (McNemar)
+Multinomial Naive Bayes,Complement Naive Bayes,0.0,,,0,0,1.0
+Multinomial Naive Bayes,Linear SVM,-3.16,-5.482,0.0001,88,161,0.0
+Complement Naive Bayes,Linear SVM,-3.16,-5.482,0.0001,88,161,0.0

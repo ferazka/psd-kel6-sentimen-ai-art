@@ -1,0 +1,4 @@
+Model,Akurasi (%),F1-Macro (%),Recall Negatif (%),F1 Negatif (%),Recall Positif (%),F1 Positif (%)
+Multinomial Naive Bayes,77.01,75.98,71.04,70.99,80.93,80.97
+Complement Naive Bayes,77.01,75.98,71.04,70.99,80.93,80.97
+Linear SVM,81.37,80.56,76.92,76.58,84.29,84.54

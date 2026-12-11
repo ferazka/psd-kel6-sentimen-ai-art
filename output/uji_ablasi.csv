@@ -1,0 +1,4 @@
+Model,F1-Macro Normal (%),F1-Macro Tanpa Kata Lexicon (%),Akurasi Normal (%),Akurasi Tanpa Kata Lexicon (%)
+Multinomial Naive Bayes,75.98,56.1,77.01,57.43
+Complement Naive Bayes,75.98,56.1,77.01,57.43
+Linear SVM,80.56,57.62,81.37,59.04

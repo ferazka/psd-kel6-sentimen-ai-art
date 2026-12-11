@@ -1,0 +1,4 @@
+Representasi,Dokumen x Fitur,Sparsity (%),Rata2 fitur aktif/dok,Skew nilai non-nol,Median skew per fitur,% fitur |skew|>1
+Count (TF),8374 x 7323,99.65,25.95,8.68,43.11,100.0
+TF-IDF,8374 x 7323,99.65,25.95,1.81,51.0,100.0
+TF-IDF sublinear,8374 x 7323,99.65,25.95,1.87,49.36,100.0
